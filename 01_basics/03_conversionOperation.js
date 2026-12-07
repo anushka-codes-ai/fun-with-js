@@ -85,7 +85,65 @@ console.log(booleanIsLoggedIn4);//true
 let someNumber = 33
 let stringNumber = String(someNumber)
 console.log(stringNumber);// 33 = look like a number but it is a string
-console.log(typeof stringNumber);//string
+console.log(typeof stringNumber);//string       
+
+
+//************operations**************//
+
+let value = 3
+let negvalue = -value 
+console.log(negvalue);
+
+console.log(2+2)
+console.log(2-2)
+console.log(2*2)
+console.log(2/2)
+console.log(2**3)
+console.log(2%3)
+
+let str1 ="chain"
+let str2 = " welcome"
+
+let str3 = str1+str2
+console.log(str3);
+
+console.log("1"+2);//12
+console.log(1+"2");//12
+console.log("1"+2+2);//122
+console.log(1+2+"2"); //32
+
+console.log(3+4*5%3); // solving okay but practically we should use brackets to avoid confusion
+
+// production-> readablility
+
+console.log(true)//true
+console.log(+true)// confusion code //1
+
+// console.log(true+) // error
+
+console.log(+"")//0 // tricky conversion but not doo! 
+
+let num1,num2,num3 
+
+num1=num2=num3 = 2+2
+//smart // coding need readablility
+
+let gameCounter = 100
+gameCounter++;
+console.log(gameCounter);
+let gameCounter1 = 100
+gameCounter1++;
+console.log(gameCounter1);
+//prefix -> increment first 
+//postfix -> after usage value increase.
+//do read othrewise u cant see the changes.
+
+
+
+
+
+
+
 
 
 
