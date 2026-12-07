@@ -62,4 +62,28 @@ const myFunction = function(){
 console.log(myFunction);
 console.log(typeof(myFunction));//function(its a function object)
 
-//type of all the variables ?? return type of all of them .
+//type of all the variables ?? return type of all of them.
+
+//++++++++++++++++++++++Memory+++++++++++++++++++++++
+
+
+//stack(Primitive), heap(non - premitive type)
+
+let myYoutubeName = "chaindotcom"
+
+let anotherName = myYoutubeName
+anotherName = "CHAINDOTCOM"
+
+console.log(anotherName);   
+
+
+let userOne = {
+    email: "chain@google.com",
+    upi:"user@ybl"
+}
+
+let userTwo = userOne
+userTwo.email="CHAIN@GOOGLE.COM"
+
+console.log(userOne.email);
+console.log(userTwo.email);
